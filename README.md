@@ -99,7 +99,7 @@ A complete SQL analytics project focused on designing a banking database and gen
 - Customer support insights
 
 🔗 Project Repository:
-(Add your Banking Project GitHub Link)
+(https://github.com/priyapaldatahub/Banking-Transaction-Analysis-SQL)
 
 ---
 
