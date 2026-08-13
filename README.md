@@ -1,18 +1,19 @@
 # Hi 👋, I'm Priya Pal
 
-## 📊 Aspiring Data Analyst | SQL | Python | Power BI | Data Visualization | AI Enthusiast
+## 📊 Aspiring Data Analyst | Python | SQL | Power BI | Data Visualization | AI Enthusiast
 
 I am an aspiring **Data Analyst** passionate about transforming raw data into meaningful insights and solving real-world business problems using data.
 
-I have experience working with **SQL, Python, Advanced Excel, Power BI, Tableau, and Python data analysis libraries** to perform data cleaning, exploratory data analysis (EDA), visualization, and business analytics.
+I have hands-on experience with **Python, SQL, MySQL, Advanced Excel, Power BI, Tableau, NumPy, Pandas, Matplotlib, and Seaborn**. I enjoy working on data cleaning, exploratory data analysis, statistical analysis, visualization, dashboard development, and business analytics projects.
 
-Currently, I am expanding my knowledge in **Machine Learning and Artificial Intelligence** to build more advanced data-driven solutions.
+Currently, I am expanding my knowledge in **Machine Learning, Artificial Intelligence, and Data Science** to build more advanced data-driven solutions.
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### 📊 Data Analytics & Visualization
+
 - Advanced Excel
 - Power BI
 - Tableau
@@ -20,8 +21,11 @@ Currently, I am expanding my knowledge in **Machine Learning and Artificial Inte
 - Dashboard Development
 - KPI Reporting
 - Data Storytelling
+- Exploratory Data Analysis (EDA)
+- Statistical Analysis
 
 ### 🗄️ Database & SQL
+
 - SQL
 - MySQL
 - MySQL Workbench
@@ -29,93 +33,263 @@ Currently, I am expanding my knowledge in **Machine Learning and Artificial Inte
 - ER Diagrams
 - Data Validation
 - Advanced SQL Queries
-- Joins, CTEs & Window Functions
+- Joins
+- CTEs
+- Window Functions
+- Views
+- Stored Procedures
+- Triggers
+- Index Optimization
 
 ### 🐍 Python & Data Science
+
 - Python
-- Pandas
 - NumPy
+- Pandas
 - Matplotlib
 - Seaborn
-- Exploratory Data Analysis (EDA)
-- Data Cleaning & Transformation
+- Data Cleaning
+- Data Transformation
+- Statistical Analysis
+- Exploratory Data Analysis
 
 ### 🤖 Currently Learning
+
 - Machine Learning
 - Artificial Intelligence
 - Predictive Analytics
-- Data Science Concepts
+- Data Science
+- Automation
 
 ### 🔧 Tools
+
 - Jupyter Notebook
 - Git & GitHub
-- Selenium
 - VS Code
+- Selenium
+- MySQL Workbench
+- Power BI
 
 ---
 
-# 📂 Featured Project
+# 📂 Featured Projects
 
-## 🏦 Banking Transaction Analysis using MySQL
+## 🏦 1. Banking Transaction Analysis using MySQL
 
-**Tools Used:** MySQL | SQL | ER Diagram
+**Tools:** MySQL | SQL | Database Design | ER Diagram
 
-A complete SQL analytics project focused on designing a banking database and generating business insights from transactional data.
+A comprehensive SQL analytics project focused on designing a relational banking database and generating business insights from customer, account, transaction, loan, card, branch, employee, and support-ticket data.
 
-### Project Highlights:
+### Key Highlights
 
-- Designed a relational database structure for banking operations.
-- Created and managed tables:
-  - Customers
-  - Accounts
-  - Transactions
-  - Loans
-  - Loan Payments
-  - Cards
-  - Branches
-  - Employees
-  - Support Tickets
+- Designed a relational banking database
+- Worked with multiple interconnected tables
+- Imported and validated large datasets
+- Implemented primary and foreign keys
+- Created an ER diagram
+- Performed transaction and customer analysis
+- Analyzed loans and loan payments
+- Analyzed branch performance
+- Created business-focused SQL queries
 
-### SQL Concepts Applied:
+### SQL Concepts
 
-✔ Database Design  
-✔ Data Import & Validation  
-✔ Primary Keys & Foreign Keys  
-✔ SQL Joins  
-✔ Aggregate Functions  
-✔ CTEs  
-✔ Window Functions  
-✔ Views  
-✔ Stored Procedures  
-✔ Triggers  
-✔ Index Optimization  
+- Database Design
+- Primary Keys & Foreign Keys
+- Joins
+- Aggregate Functions
+- CTEs
+- Window Functions
+- Views
+- Stored Procedures
+- Triggers
+- Indexes
+- Data Validation
 
-### Business Analysis:
-
-- Customer transaction analysis
-- Branch performance analysis
-- Loan analysis
-- Account balance trends
-- Customer support insights
-
-🔗 Project Repository:
-(https://github.com/priyapaldatahub/Banking-Transaction-Analysis-SQL)
+🔗 **[View Project Repository](https://github.com/priyapaldatahub/Banking-Transaction-Analysis-SQL)**
 
 ---
 
+## 📊 2. Power BI Dashboard Projects
 
+**Tools:** Power BI | Excel | Data Cleaning | Data Modeling | DAX | Data Visualization
+
+Developed interactive Power BI dashboards to transform raw data into meaningful business insights.
+
+### Dashboard Skills Demonstrated
+
+- Data Import & Transformation
+- Data Cleaning
+- Data Modeling
+- Relationships
+- DAX Measures
+- KPI Cards
+- Interactive Slicers
+- Filters
+- Bar Charts
+- Tables
+- Trend Analysis
+- Dashboard Design
+- Business Insights
+
+### Dashboard Focus
+
+- KPI performance monitoring
+- Trend analysis
+- Category-wise analysis
+- Interactive filtering
+- Data-driven business insights
+- Professional dashboard design
+
+🔗 **[View Power BI Dashboard](YOUR_POWER_BI_PROJECT_LINK)**
+
+---
+
+## 🎬 3. IMDb Movie Data Analysis & Web Scraping
+
+**Tools:** Python | Selenium | BeautifulSoup | Pandas | Matplotlib | Power BI
+
+A movie data analysis project where IMDb movie information was collected using web scraping and transformed into a structured dataset for analysis and visualization.
+
+### Project Highlights
+
+- Automated movie data collection using Selenium
+- Used BeautifulSoup for HTML parsing
+- Extracted movie information from IMDb
+- Structured scraped data using Pandas
+- Performed data cleaning and transformation
+- Analyzed movie ratings and genres
+- Analyzed directors and actors
+- Created a Power BI dashboard for interactive analysis
+
+### Data Collected
+
+- Movie Name
+- Release Date
+- Genre
+- Runtime
+- Story
+- IMDb Rating
+- Vote Count
+- Director
+- Actors
+- Movie URL
+
+### Skills Demonstrated
+
+- Web Scraping
+- Selenium Automation
+- BeautifulSoup
+- Python
+- Pandas
+- Data Cleaning
+- Exploratory Data Analysis
+- Power BI
+- Data Visualization
+
+🔗 **[View IMDb Project Repository](YOUR_IMDB_PROJECT_LINK)**
+
+---
+
+## 🎓 4. Student Performance Analysis using NumPy & Statistics
+
+**Tools:** Python | NumPy | Pandas | Matplotlib | Statistics | Jupyter Notebook
+
+A statistical data analysis project based on **5,000 student records**, designed to analyze academic performance and identify meaningful relationships between study habits, attendance, and student results.
+
+### Project Highlights
+
+- Analyzed 5,000 student records
+- Performed data quality checks
+- Used NumPy arrays for numerical analysis
+- Calculated descriptive statistics
+- Analyzed subject-wise performance
+- Identified top and bottom-performing students
+- Analyzed grade distribution
+- Compared study hours with academic performance
+- Compared attendance with academic performance
+- Performed correlation analysis
+- Classified students into performance levels
+
+### Statistical Techniques
+
+- Mean
+- Median
+- Mode
+- Variance
+- Standard Deviation
+- Minimum & Maximum
+- Percentiles
+- Correlation
+- Boolean Filtering
+- Conditional Classification
+
+### Visualizations
+
+- Student Percentage Distribution
+- Average Score by Subject
+- Grade Distribution
+- Study Hours vs Percentage
+- Attendance vs Percentage
+- Study Hours Group vs Performance
+
+🔗 **[View Student Performance Project](YOUR_NUMPY_PROJECT_LINK)**
+
+---
+
+# 📈 Projects & Skills Overview
+
+| Project | Main Technologies | Key Skills |
+|---|---|---|
+| 🏦 Banking Transaction Analysis | MySQL, SQL | Database Design, SQL Analytics, CTEs, Window Functions |
+| 📊 Power BI Dashboards | Power BI, DAX | Dashboarding, KPIs, Data Modeling, Visualization |
+| 🎬 IMDb Movie Analysis | Python, Selenium, Power BI | Web Scraping, EDA, Data Cleaning, Visualization |
+| 🎓 Student Performance Analysis | Python, NumPy, Statistics | Statistical Analysis, EDA, NumPy, Visualization |
+
+---
+
+# 🎯 Career Interests
+
+I am interested in opportunities related to:
+
+- Data Analyst
+- Business Analyst
+- Junior Data Analyst
+- Data Science
+- Python & Data Analytics
+- Business Intelligence
+- SQL Analytics
+
+I am particularly interested in using data to solve real-world business problems and support data-driven decision-making.
+
+---
+
+# 🤖 Currently Learning
+
+I am continuously improving my skills in:
+
+- Machine Learning
+- Artificial Intelligence
+- Predictive Analytics
+- Advanced Data Science
+- Python Automation
+- Business Analytics
+
+---
 
 # 📫 Connect With Me
 
-💻 GitHub:
+💻 **GitHub:**  
 https://github.com/priyapaldatahub
 
-💼 LinkedIn:
-(www.linkedin.com/in/priyakailashnathpal)
+💼 **LinkedIn:**  
+https://www.linkedin.com/in/priyakailashnathpal/
 
-📧 Email:
-(palpriyak04@gmail.com)
+📧 **Email:**  
+palpriyak04@gmail.com
 
 ---
 
-⭐ Thanks for visiting my profile!
+## ⭐ Thanks for visiting my profile!
+
+Feel free to explore my repositories and projects. I am always interested in learning, building, and solving problems with data.
