@@ -141,7 +141,7 @@ Developed interactive Power BI dashboards to transform raw data into meaningful 
 - Data-driven business insights
 - Professional dashboard design
 
-🔗 **[View Power BI Dashboard](YOUR_POWER_BI_PROJECT_LINK)**
+🔗 **https://github.com/priyapaldatahub/IMDb-Top-Rated-Indian-Movies-PowerBI**
 
 ---
 
