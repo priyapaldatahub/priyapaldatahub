@@ -187,7 +187,8 @@ A movie data analysis project where IMDb movie information was collected using w
 - Power BI
 - Data Visualization
 
-🔗 **[View IMDb Project Repository](YOUR_IMDB_PROJECT_LINK)**
+🔗 ****
+
 
 ---
 
