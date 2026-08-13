@@ -234,7 +234,7 @@ A statistical data analysis project based on **5,000 student records**, designed
 - Attendance vs Percentage
 - Study Hours Group vs Performance
 
-🔗 **[View Student Performance Project](YOUR_NUMPY_PROJECT_LINK)**
+🔗 **https://github.com/priyapaldatahub/Student-Performance-NumPy-Statistics**
 
 ---
 
