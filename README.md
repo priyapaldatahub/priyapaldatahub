@@ -106,7 +106,7 @@ A comprehensive SQL analytics project focused on designing a relational banking 
 - Indexes
 - Data Validation
 
-🔗 **[View Project Repository](https://github.com/priyapaldatahub/Banking-Transaction-Analysis-SQL)**
+🔗 **https://github.com/priyapaldatahub/Banking-Transaction-Analysis-SQL**
 
 ---
 
