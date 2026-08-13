@@ -187,7 +187,7 @@ A movie data analysis project where IMDb movie information was collected using w
 - Power BI
 - Data Visualization
 
-🔗 ****
+🔗 **https://github.com/priyapaldatahub/Student-Performance-NumPy-Statistics**
 
 
 ---
