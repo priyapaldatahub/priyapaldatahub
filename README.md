@@ -4,7 +4,7 @@
 
 I am an aspiring **Data Analyst** passionate about transforming raw data into meaningful insights and solving real-world business problems using data.
 
-I have hands-on experience with **Python, SQL, MySQL, Advanced Excel, Power BI, Tableau, NumPy, Pandas, Matplotlib, and Seaborn**. I enjoy working on data cleaning, exploratory data analysis, statistical analysis, visualization, dashboard development, and business analytics projects.
+I have hands-on project experience with **Python, SQL, MySQL, Advanced Excel, Power BI, Tableau, NumPy, Pandas, Matplotlib, and Seaborn**. I enjoy working on data cleaning, exploratory data analysis, statistical analysis, visualization, dashboard development, and business analytics projects.
 
 Currently, I am expanding my knowledge in **Machine Learning, Artificial Intelligence, and Data Science** to build more advanced data-driven solutions.
 
@@ -52,6 +52,7 @@ Currently, I am expanding my knowledge in **Machine Learning, Artificial Intelli
 - Data Transformation
 - Statistical Analysis
 - Exploratory Data Analysis
+- Feature Analysis
 
 ### 🤖 Currently Learning
 
@@ -106,7 +107,8 @@ A comprehensive SQL analytics project focused on designing a relational banking 
 - Indexes
 - Data Validation
 
-🔗 **https://github.com/priyapaldatahub/Banking-Transaction-Analysis-SQL**
+🔗 **GitHub:**  
+https://github.com/priyapaldatahub/Banking-Transaction-Analysis-SQL
 
 ---
 
@@ -141,7 +143,8 @@ Developed interactive Power BI dashboards to transform raw data into meaningful 
 - Data-driven business insights
 - Professional dashboard design
 
-🔗 **https://github.com/priyapaldatahub/IMDb-Top-Rated-Indian-Movies-PowerBI**
+🔗 **GitHub:**  
+https://github.com/priyapaldatahub/IMDb-Top-Rated-Indian-Movies-PowerBI
 
 ---
 
@@ -187,8 +190,8 @@ A movie data analysis project where IMDb movie information was collected using w
 - Power BI
 - Data Visualization
 
-🔗 **https://github.com/priyapaldatahub/Student-Performance-NumPy-Statistics**
-
+🔗 **GitHub:**  
+https://github.com/priyapaldatahub/IMDb-Top-Rated-Indian-Movies-PowerBI
 
 ---
 
@@ -234,7 +237,69 @@ A statistical data analysis project based on **5,000 student records**, designed
 - Attendance vs Percentage
 - Study Hours Group vs Performance
 
-🔗 **https://github.com/priyapaldatahub/Student-Performance-NumPy-Statistics**
+🔗 **GitHub:**  
+https://github.com/priyapaldatahub/Student-Performance-NumPy-Statistics
+
+---
+
+## 👥 5. Customer Exploratory Data Analysis using Python
+
+**Tools:** Python | Pandas | NumPy | Matplotlib | Seaborn | Scikit-learn | Jupyter Notebook
+
+An Exploratory Data Analysis project focused on understanding **customer purchasing behavior, spending patterns, product category relationships, and customer characteristics**.
+
+### 📊 Dataset
+
+- **440 customer records**
+- **8 features**
+- Customer purchasing and spending information
+
+### Project Highlights
+
+- Loaded and explored the customer dataset
+- Checked dataset shape and structure
+- Analyzed data types
+- Checked missing values
+- Checked duplicate records
+- Performed descriptive statistical analysis
+- Analyzed numerical and categorical features
+- Performed univariate analysis
+- Performed bivariate analysis
+- Analyzed customer spending patterns
+- Performed correlation analysis
+- Identified relationships between product categories
+- Analyzed potential outliers
+- Created data visualizations
+- Extracted meaningful insights from the dataset
+
+### Features Analyzed
+
+- Channel
+- Region
+- Fresh
+- Milk
+- Grocery
+- Frozen
+- Detergents_Paper
+- Delicatessen
+
+### Skills Demonstrated
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Exploratory Data Analysis
+- Data Cleaning
+- Statistical Analysis
+- Data Visualization
+- Correlation Analysis
+- Feature Analysis
+- Machine Learning Preparation
+
+🔗 **GitHub:**  
+https://github.com/priyapaldatahub/Customer-EDA-ML
 
 ---
 
@@ -246,6 +311,7 @@ A statistical data analysis project based on **5,000 student records**, designed
 | 📊 Power BI Dashboards | Power BI, DAX | Dashboarding, KPIs, Data Modeling, Visualization |
 | 🎬 IMDb Movie Analysis | Python, Selenium, Power BI | Web Scraping, EDA, Data Cleaning, Visualization |
 | 🎓 Student Performance Analysis | Python, NumPy, Statistics | Statistical Analysis, EDA, NumPy, Visualization |
+| 👥 Customer EDA | Python, Pandas, Seaborn | EDA, Data Cleaning, Statistics, Correlation Analysis |
 
 ---
 
